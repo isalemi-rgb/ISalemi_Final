@@ -1,0 +1,22 @@
+{
+  "pokedex": [
+    {
+      "name": "Dreepy",
+      "type": "Ghost",
+      "hp": 28,
+      "img": "./images/dreepyIMG.jpg"
+    },
+    {
+      "name": "Mawile",
+      "type": "Fairy",
+      "hp": 50,
+      "img": "./images/mawileIMG.png"
+    },
+    {
+      "name": "Nickit",
+      "type": "Dark",
+      "hp": 40,
+      "img": "./images/nickitIMG.jpg"
+    }
+  ]
+}
